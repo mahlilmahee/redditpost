@@ -26,7 +26,7 @@ function App() {
          
       </h2>
       <div>
-        <p>Type the subreddit name you want to find than the latest post will be shown here </p>
+        <p>Type the subreddit name you want to find than the latest a mahee  post will be shown here </p>
       </div>
       </header>
       <div className="article">
